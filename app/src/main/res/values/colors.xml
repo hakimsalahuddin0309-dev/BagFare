@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Modern Teal Palette -->
+    <color name="primary_teal">#009CA6</color>
+    <color name="dark_teal">#006D75</color>
+    <color name="light_teal">#E6F5F5</color>
+    <color name="background_light">#F7FAFA</color>
+    <color name="white">#FFFFFF</color>
+    <color name="main_text">#263238</color>
+    <color name="secondary_text">#78909C</color>
+    <color name="border_grey">#CFD8DC</color>
+</resources>

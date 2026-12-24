@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BagFare</string>
+    <string name="toolbar_title">BagFare</string>
+    <string name="toolbar_about_title">About BagFare</string>
+
+    <!-- Menu items -->
+    <string name="menu_share">Share</string>
+    <string name="menu_about">About</string>
+
+    <!-- Calculator screen -->
+    <string name="instruction_text">Enter your checked baggage weight, select your ticket class, and enter the excess baggage rate to calculate your fee.</string>
+    <string name="label_baggage_weight">Checked Baggage Weight (kg)</string>
+    <string name="hint_baggage_weight">e.g. 42.5</string>
+    <string name="label_ticket_class">Ticket Class</string>
+    <string name="radio_economy">Economy (20 kg)</string>
+    <string name="radio_business">Business (40 kg)</string>
+    <string name="label_excess_rate">Excess Baggage Rate (RM / kg)</string>
+    <string name="hint_excess_rate">e.g. 12.00</string>
+    <string name="btn_calculate">CALCULATE FEE</string>
+
+    <!-- Result card -->
+    <string name="result_card_title">Calculation Summary</string>
+    <string name="result_prompt">Your excess baggage calculation will appear here.</string>
+    <string name="label_excess_weight">Excess Weight:</string>
+    <string name="label_excess_charge">Excess Charge:</string>
+    <string name="label_total_payable">Total Payable:</string>
+    <string name="default_weight_value">0 kg</string>
+    <string name="default_currency_value">RM 0.00</string>
+
+    <!-- Notices -->
+    <string name="notice_allowance">Economy includes 20 kg free baggage allowance. Business includes 40 kg.</string>
+    <string name="notice_service_tax">An additional 8% service tax is included in the final amount.</string>
+
+    <!-- Validation errors -->
+    <string name="error_empty_weight">Please enter checked baggage weight.</string>
+    <string name="error_negative_weight">Baggage weight cannot be negative.</string>
+    <string name="error_invalid_weight">Please enter a valid number for weight.</string>
+    <string name="error_empty_rate">Please enter excess baggage rate.</string>
+    <string name="error_negative_rate">Excess baggage rate cannot be negative.</string>
+    <string name="error_invalid_rate">Please enter a valid number for rate.</string>
+
+    <!-- Share -->
+    <string name="share_chooser_title">Share BagFare via</string>
+    <string name="share_message">Check out BagFare – Excess Baggage Calculator on GitHub: https://github.com/YOUR_GITHUB_USERNAME/BagFare</string>
+
+    <!-- About screen -->
+    <string name="about_app_name">BagFare</string>
+    <string name="about_description">An easy-to-use excess baggage fee calculator for air travellers.</string>
+    <string name="about_label_developer">Developer Name</string>
+    <string name="about_dev_name">WAN MUHAMAD HAKIM BIN SALAHUDIDN</string>
+    <string name="about_label_group">Group</string>
+    <string name="about_dev_group">D1CDCS2405b</string>
+    <string name="about_label_student_number">Student ID</string>
+    <string name="about_dev_student_number">2024282186</string>
+    <string name="about_label_programme">Programme Code</string>
+    <string name="about_dev_programme">CDCS240 BACHELOR OF INFORMATION TECHNOLOGY (Hons.)</string>
+    <string name="about_label_version">Version</string>
+    <string name="about_version">1.0.0</string>
+    <string name="about_label_github">GitHub Repository</string>
+    <string name="github_url">https://github.com/YOUR_GITHUB_USERNAME/BagFare</string>
+    <string name="about_copyright">Tiktok: _wemak</string>
+    <string name="btn_back_to_calculator">BACK TO CALCULATOR</string>
+</resources>
