@@ -54,8 +54,7 @@
 
 ## Developer Information
 
-- **Developer Name**: `[INSERT YOUR NAME]`
-- **Group**: `[INSERT YOUR GROUP]`
-- **Student Number**: `[INSERT YOUR STUDENT NUMBER]`
-- **Programme Code**: `[INSERT YOUR PROGRAMME CODE]`
-- **GitHub Repository**: `https://github.com/YOUR_GITHUB_USERNAME/BagFare`
+- **Developer Name**: `WAN MUHAMAD HAKIM BIN SALAHUDDIN`
+- **Group**: `D1CDCS2405B`
+- **Student Number**: `2024282186`
+- **Programme Code**: `CDCS240 BACHELOR OF INFORMATION TECHNOLOGY (Hons.)`
